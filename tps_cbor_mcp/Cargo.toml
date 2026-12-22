@@ -24,7 +24,7 @@ path = "src/main.rs"
 [dependencies]
 # Every domain operation this server exposes is core's. Nothing here reimplements one: the alias
 # rule, the config directory layout and the CBOR/CDDL/COSE work are all taken from there.
-tps_cbor_core = { path = "../tps_cbor_core" }
+tps_cbor_core = { path = "../tps_cbor_core", version = "0.10.2" }
 
 # Three things core does not re-export, following the precedent in tps_cbor_tui/Cargo.toml:
 #   tps_cddl  -- Config, SEMANTICS, and ast::offset_to_line_col, which is the only sanctioned
@@ -32,8 +32,8 @@ tps_cbor_core = { path = "../tps_cbor_core" }
 #   tps_cose  -- decode_cose_key, which the signing and verifying tools need to turn stored bytes
 #                into a key. core's cose::ops takes a borrowed CoseKey.
 #   zeroize   -- Zeroizing, for key bytes between the store and the operation.
-tps_cddl = { path = "../tps_cddl", version = "0.10.0", features = ["modules"] }
-tps_cose = { path = "../tps_cose", version = "0.10.0", features = [
+tps_cddl = { path = "../tps_cddl", version = "0.10.2", features = ["modules"] }
+tps_cose = { path = "../tps_cose", version = "0.10.2", features = [
     "ring",
     "std",
     "cose_sign",
