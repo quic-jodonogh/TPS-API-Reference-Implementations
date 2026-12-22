@@ -16,9 +16,6 @@ rust-version = "1.85"
 readme = "README.md"
 keywords = ["cbor", "cddl", "cose", "mcp"]
 categories = ["development-tools", "encoding"]
-# Not published: this is a developer tool whose interface is the MCP tool set rather than a Rust
-# API, and it depends on tps_cbor_core, which is itself publish = false.
-publish = false
 
 [[bin]]
 name = "cbor-mcp"

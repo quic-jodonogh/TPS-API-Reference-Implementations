@@ -26,9 +26,6 @@ rust-version = "1.85"
 readme = "README.md"
 keywords = ["cbor", "cddl", "cose", "gui", "edn"]
 categories = ["development-tools", "encoding"]
-# Not published: this is a developer application, distributed as a built binary rather than as a
-# library, and it is the only crate here that needs the MPL-2.0 exceptions in deny.toml.
-publish = false
 
 [[bin]]
 name = "cbor-ide"

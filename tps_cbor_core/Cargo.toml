@@ -16,9 +16,6 @@ rust-version = "1.85"
 readme = "README.md"
 keywords = ["cbor", "cddl", "cose", "edn"]
 categories = ["development-tools", "encoding"]
-# Not published: this exists to be shared between tps_cbor_ide and tps_cbor_tui, and its API is
-# shaped by those two consumers rather than by a general audience.
-publish = false
 
 [dependencies]
 # "spans" is what makes the CBOR-to-EDN span table available, and the tracer's
